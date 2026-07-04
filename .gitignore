@@ -1,0 +1,11 @@
+# Dependências
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Builds e temporários
+client/dist/
+.env
+.DS_Store
+*.log
+.gemini/
